@@ -123,7 +123,7 @@ Solucionar los errores que vayan surgiendo durante el despliegue, tanto en el wo
 
 Un miembro del equipo de ingeniería de modelos ha intentado migrar el despliegue de un modelo propio *fine-tuneado* (`mi-org/gemma-2b-finetuned`, repositorio privado en Hugging Face, ~2,5B parámetros) a un clúster GKE que únicamente dispone de nodos CPU (`e2-standard-4`, con 4 vCPU y 16 GB de RAM por nodo).
 
-Al aplicar el siguiente manifiesto `InferenceService`, el despliegue falla reiteradamente. **Identifica 4 problemas técnicos** en esta configuración y explica brevemente cómo corregir cada uno para que el modelo arranque y responda de forma estable (**0,25 puntos por cada problema correctamente identificado y resuelto**):
+Al aplicar el siguiente manifiesto `InferenceService`, el despliegue falla reiteradamente... **Identifica 4 problemas técnicos** en esta configuración y explica brevemente cómo corregir cada uno para que el modelo arranque y responda de forma estable (**0,25 puntos por cada problema correctamente identificado y resuelto**):
 
 ```yaml
 apiVersion: serving.kserve.io/v1beta1
